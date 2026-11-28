@@ -3,15 +3,16 @@
     <channel>
         <title>Drafter</title>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Sun, 29 Nov 2026 02:46:41 +0900</pubDate>
-            <link>https://github.com/HOYUN-Y/drafter-releases/releases/latest</link>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <title>0.1.2</title>
+            <pubDate>Sun, 29 Nov 2026 04:15:49 +0900</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.2</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[공개 업데이트와 Homebrew 업그레이드 경로를 검증하기 위한 유지보수 릴리스입니다.
+            <description sparkle:format="plain-text"><![CDATA[설정 창이 열린 상태에서 업데이트가 정상 종료 및 재실행되지 않던 문제를 수정했습니다.
+0.1.0 또는 0.1.1에서 업그레이드할 때는 업데이트 창이 열린 뒤 Drafter 설정 창을 닫고 설치 및 재실행을 선택해 주세요.
 ]]></description>
-            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.1/Drafter-0.1.1.dmg" length="5275514" type="application/octet-stream" sparkle:edSignature="k3q6XkmlnOQ2nhcYeg0BMR5zCx5ocrSy2RdoUoXg8yARQYd3gt1Y7sA5Xsmi4Zx8V3SHkoSzd7t05SOwlHQPBw=="/>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.2/Drafter-0.1.2.dmg" length="5271908" type="application/octet-stream" sparkle:edSignature="/9LdVTnxSdtqOQ1zhMk7kgB9W0/rPK34KGekK+FGjQFF1ROaZVb1Abt0XbKaBwtbUiPZUwVf71WK8qBTMCmwAw=="/>
         </item>
     </channel>
 </rss>
