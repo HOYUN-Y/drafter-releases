@@ -3,15 +3,15 @@
     <channel>
         <title>Drafter</title>
         <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 29 Nov 2026 01:36:26 +0900</pubDate>
+            <title>0.1.1</title>
+            <pubDate>Sun, 29 Nov 2026 02:46:41 +0900</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/latest</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.0 첫 공개 버전입니다. macOS 15 이상에서 Markdown, TXT, RTF와 Drafter 템플릿 문서를 편집할 수 있습니다.
+            <description sparkle:format="plain-text"><![CDATA[공개 업데이트와 Homebrew 업그레이드 경로를 검증하기 위한 유지보수 릴리스입니다.
 ]]></description>
-            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.0/Drafter-0.1.0.dmg" length="5275555" type="application/octet-stream" sparkle:edSignature="N2JsqEEZDbldphKpmLVHXT1p1duL0yGVp4+h4Rv9xDiHZnIPk+qmuTzuWpOHT254U/Kc7/kf5yKXmjoAkDv/CQ=="/>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.1/Drafter-0.1.1.dmg" length="5275514" type="application/octet-stream" sparkle:edSignature="k3q6XkmlnOQ2nhcYeg0BMR5zCx5ocrSy2RdoUoXg8yARQYd3gt1Y7sA5Xsmi4Zx8V3SHkoSzd7t05SOwlHQPBw=="/>
         </item>
     </channel>
 </rss>
