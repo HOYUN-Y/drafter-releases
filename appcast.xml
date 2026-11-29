@@ -3,16 +3,17 @@
     <channel>
         <title>Drafter</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Sun, 29 Nov 2026 04:15:49 +0900</pubDate>
-            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.2</link>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <title>0.1.3</title>
+            <pubDate>Sun, 29 Nov 2026 23:24:16 +0900</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.3</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[설정 창이 열린 상태에서 업데이트가 정상 종료 및 재실행되지 않던 문제를 수정했습니다.
-0.1.0 또는 0.1.1에서 업그레이드할 때는 업데이트 창이 열린 뒤 Drafter 설정 창을 닫고 설치 및 재실행을 선택해 주세요.
+            <description sparkle:format="plain-text"><![CDATA[TXT·Markdown의 기본 글자 크기, 들여쓰기 폭, Markdown 원문·서식과 작업 목록 표시를 설정할 수 있습니다.
+TXT·Markdown 자동 저장은 설정에서 켤 수 있으며 기본값은 꺼짐입니다.
+탭 막대에서 탭을 조금 움직일 때 본문에 분할 미리보기가 뜨는 문제를 수정했습니다.
 ]]></description>
-            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.2/Drafter-0.1.2.dmg" length="5271908" type="application/octet-stream" sparkle:edSignature="/9LdVTnxSdtqOQ1zhMk7kgB9W0/rPK34KGekK+FGjQFF1ROaZVb1Abt0XbKaBwtbUiPZUwVf71WK8qBTMCmwAw=="/>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.3/Drafter-0.1.3.dmg" length="5374480" type="application/octet-stream" sparkle:edSignature="lLYn23PaZT6aAtbv/MWHXomoenaZ4Kti+9QKDDb3XSTSBt10IepCS9BtPQdQPFyj7RfKrCABpOT9e7sFJAdGDw=="/>
         </item>
     </channel>
 </rss>
