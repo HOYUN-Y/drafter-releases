@@ -3,16 +3,15 @@
     <channel>
         <title>Drafter</title>
         <item>
-            <title>0.1.6</title>
-            <pubDate>Wed, 02 Dec 2026 16:27:48 +0000</pubDate>
-            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.6</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <title>0.1.7</title>
+            <pubDate>Thu, 03 Dec 2026 07:25:31 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.7</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[채팅에서 위로 스크롤해 이전 메시지를 읽을 수 있습니다. 새 답변을 받는 동안 읽던 위치가 유지되며, 최신 메시지로 이동 버튼으로 돌아갈 수 있습니다.
-응답을 받는 중에도 완성된 Markdown 표 행이 표시됩니다. 넓은 표와 코드는 각 블록 안에서 가로로 스크롤합니다. 중지한 응답은 받은 부분을 남깁니다.
+            <description sparkle:format="plain-text"><![CDATA[채팅에 /를 입력하면 명령과 로컬 스킬을 볼 수 있습니다. /clear는 기존 기록을 보관하고 새 대화를 엽니다. 지원되는 Codex CLI에서 /compact로 컨텍스트를 압축하고 /goal, /goal clear로 목표를 확인하거나 해제할 수 있습니다.
 ]]></description>
-            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.6/Drafter-0.1.6.dmg" length="6273424" type="application/octet-stream" sparkle:edSignature="YsPkF+ADf0+jms5GiMLOMdaAXkrKKC/XMT+HBK8mWGK+GMrCXAKfVuWLQHqIJoOGzFFnRgJkoDuyGoAIrgjWAA=="/>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.7/Drafter-0.1.7.dmg" length="6343598" type="application/octet-stream" sparkle:edSignature="ZMGtYmsBmKWrok8LOGdSJUWVH9T5ymTakLsHAhE1TjsdihuavGKbgju+ZcQe4R2/nSBEqyaqSFpIRqQA9N2yCQ=="/>
         </item>
     </channel>
 </rss>
