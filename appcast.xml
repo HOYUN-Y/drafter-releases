@@ -3,6 +3,17 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.9</title>
+            <pubDate>Sun, 06 Dec 2026 12:37:33 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.9</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Markdown 편집기에 인용, 코드, 구분선, 취소선, 링크 이름, 밑줄형 제목과 표 표시를 추가했습니다. 넓은 표는 표 안에서 가로로 이동합니다. 클릭, 방향키 또는 검색으로 표 원문을 열어 편집할 수 있습니다. 복사와 저장에는 Markdown 원문을 사용합니다.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.9/Drafter-0.1.9.dmg" length="9178988" type="application/octet-stream" sparkle:edSignature="985pGAapwpVY4wY7lw3WijJPyOHI0KCZ7L+oXwPVmV0MvIXsHFaSotPiE+0zs8zoUp5H0Rhy6oW4wzkA5V5BCg=="/>
+        </item>
+        <item>
             <title>0.1.8</title>
             <pubDate>Fri, 04 Dec 2026 17:22:20 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.8</link>
