@@ -3,6 +3,22 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.11</title>
+            <pubDate>Tue, 08 Dec 2026 12:04:57 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.11</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.11
+
+• 오른쪽 채팅에서 TXT, Markdown, RTF, Drafter 문서를 생성하고 저장한 뒤 새 탭으로 엽니다.
+• RTF 본문을 수정할 수 있습니다. 채팅에서 파일을 휴지통으로 옮길 때는 대상과 경로를 확인합니다.
+• Drafter 문서 권한에 자동을 추가했습니다. 등록 폴더에서의 문서 생성과 원문이 일치하는 편집에 적용합니다.
+• 지원하는 Codex 환경에서 Approve for me를 선택할 수 있습니다. 승인 카드와 대기 표시는 요청을 보낸 창에 연결됩니다.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.11/Drafter-0.1.11.dmg" length="9461063" type="application/octet-stream" sparkle:edSignature="CEIHNx/Fd5zIsZuUkGOdtKckbk5Uq3qhof8X2sBqUD4d+N0K8iBT7nssgYn1TP6M4jS5HWHVHNb0fumXZnSJDQ=="/>
+        </item>
+        <item>
             <title>0.1.10</title>
             <pubDate>Sun, 06 Dec 2026 21:41:40 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.10</link>
