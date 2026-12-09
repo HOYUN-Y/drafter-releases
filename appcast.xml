@@ -3,6 +3,19 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.13</title>
+            <pubDate>Wed, 09 Dec 2026 15:46:21 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.13</link>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.13
+
+• 에이전트 탭에서 사용자가 설치하고 로그인한 Claude Code CLI를 선택할 수 있습니다.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.13/Drafter-0.1.13.dmg" length="9473504" type="application/octet-stream" sparkle:edSignature="MGSnKTC3EINymwoj8T5KwXU7rEvfwaT56vdsV8LkBnePvRFl15E+J7AE+jCJHq5at5xe7rLOtE3xzX/aiNbaAQ=="/>
+        </item>
+        <item>
             <title>0.1.12</title>
             <pubDate>Wed, 09 Dec 2026 15:36:41 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.12</link>
