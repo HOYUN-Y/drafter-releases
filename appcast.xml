@@ -3,6 +3,20 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.12</title>
+            <pubDate>Wed, 09 Dec 2026 15:36:41 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.12</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.12
+
+• 창과 분할 경계선의 너비를 드래그할 때 긴 문서의 레이아웃 계산을 줄였습니다.
+• Markdown 표는 줄 배치가 끝난 위치를 사용해 표시합니다.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.12/Drafter-0.1.12.dmg" length="9467950" type="application/octet-stream" sparkle:edSignature="OMCIbzPSHQHcCGDkUsNGUkT7KNS0LGUJdQlbVG1NAxXTEfq86pYda/TJ7qsSzcwEU/AzZl0SbskWMvPIYsY5Bg=="/>
+        </item>
+        <item>
             <title>0.1.11</title>
             <pubDate>Tue, 08 Dec 2026 12:04:57 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.11</link>
