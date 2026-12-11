@@ -3,6 +3,19 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.14</title>
+            <pubDate>Fri, 11 Dec 2026 14:06:16 +0000</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.14</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.14
+
+• 자기소개서 문서와 템플릿 관리에서 최소·최대 분량을 입력하고 지울 때 편집한 값이 저장되도록 수정했습니다.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.14/Drafter-0.1.14.dmg" length="9478730" type="application/octet-stream" sparkle:edSignature="ao0TgedBziU5yHNpuoYBAT9vDXlpDgFZMq62hvc/lA3C4tanhYVhvXSNQ0sXOd+OvqhmI1nsKiCEhIehIq3ECQ=="/>
+        </item>
+        <item>
             <title>0.1.13</title>
             <pubDate>Wed, 09 Dec 2026 15:46:21 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.13</link>
