@@ -3,6 +3,27 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.16</title>
+            <pubDate>Wed, 16 Dec 2026 18:43:02 GMT</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.16</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.16
+
+한국어
+
+• 설정 → 일반 → 언어에서 한국어와 영어를 선택할 수 있습니다.
+• 기본값은 한국어이며, 새 언어는 Drafter를 종료한 뒤 다시 실행하면 적용됩니다.
+
+English
+
+• Choose Korean or English in Settings → General → Language.
+• Korean is the default. Quit and reopen Drafter to apply your selection.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.16/Drafter-0.1.16.dmg" length="10057181" type="application/octet-stream" sparkle:edSignature="YBmc/B4BF68BRpqOm8BI1qoyBPMah36MNw6RNYWi9x7894T7FZXWTZtaMzww0MxRRzjyxj/dzrSUfx4QHTiwCA=="/>
+        </item>
+        <item>
             <title>0.1.15</title>
             <pubDate>Fri, 11 Dec 2026 14:23:27 +0000</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.15</link>
