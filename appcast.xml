@@ -3,6 +3,25 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.17</title>
+            <pubDate>Thu, 17 Dec 2026 13:09:34 GMT</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.17</link>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.17
+
+한국어
+
+• 자기소개서와 양식 관리에서 최소·최대 글자 수를 입력하거나 지울 때 앱이 멈출 수 있던 문제를 수정했습니다.
+
+English
+
+• Fixed a freeze when typing or clearing the Min and Max length fields in cover letters and the template manager.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.17/Drafter-0.1.17.dmg" length="10055221" type="application/octet-stream" sparkle:edSignature="AB4pkOoD6hXGGFkZ533NVfj5IOIAKRWUYPTXpPtI+2RE/kEvqt5P4Dh+5C0jBIYmVjs++pZ3KhtNkSGxZ8daBw=="/>
+        </item>
+        <item>
             <title>0.1.16</title>
             <pubDate>Wed, 16 Dec 2026 18:43:02 GMT</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.16</link>
