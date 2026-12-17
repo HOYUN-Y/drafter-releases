@@ -3,6 +3,29 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.19</title>
+            <pubDate>Thu, 17 Dec 2026 20:43:54 GMT</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.19</link>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.19
+
+한국어
+
+- 자기소개서 문항의 **외부 AI 작업** 메뉴에서 문항과 글자 수 조건을 복사하거나 Codex·Claude Code에 로컬 MCP로 연결할 수 있습니다.
+- 외부에서 받은 수정안은 기존 답변과 글자 수를 비교한 뒤 승인하면 반영됩니다. 작업 기록에서 처리 결과를 보고 해당 문항을 다시 열 수 있습니다.
+- 업데이트 후 첫 실행에 기존 설정과 대화, 작업 공간 기록을 `~/.drafter`로 복사합니다. `~/.career-editor`는 복구용으로 남습니다.
+
+English
+
+- Copy cover-letter question context and length rules or connect Codex and Claude Code with local MCP from the External AI menu.
+- Compare proposed edits and character counts before approving. Use the activity log to revisit a question and see what happened to a proposal.
+- On first launch after updating, Drafter copies existing settings, conversations, and workspace state to `~/.drafter`. The `~/.career-editor` folder stays available for recovery.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.19/Drafter-0.1.19.dmg" length="10638019" type="application/octet-stream" sparkle:edSignature="gQeqfDyuhOixYtHdkhEnhfDWFzJMWwdqe/M9khVqDgq90KYRBQ0obKw+dbAbT8KmBZ/l8SNHrKrum3fsg39jAw=="/>
+        </item>
+        <item>
             <title>0.1.18</title>
             <pubDate>Thu, 17 Dec 2026 15:05:28 GMT</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.18</link>
