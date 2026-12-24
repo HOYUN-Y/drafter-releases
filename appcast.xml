@@ -3,6 +3,31 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.22</title>
+            <pubDate>Thu, 24 Dec 2026 17:54:56 GMT</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.22</link>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.22
+
+한국어
+
+- 탐색기에서 파일을 한 번 클릭하면 기울임꼴 제목의 미리보기 탭이 열립니다. 다른 파일을 선택하면 같은 영역의 미리보기 탭을 교체합니다. 파일이나 탭 제목을 더블클릭하거나 편집하면 탭이 유지됩니다.
+- 마지막 창을 닫아도 Drafter와 진행 중인 에이전트 응답이 유지됩니다. Dock에서 Drafter를 클릭하면 작업 화면으로 돌아갑니다. 완전히 종료하려면 ⌘Q를 누르세요.
+- 탐색기 행 간격을 줄이고 창을 다시 열 때 활성 파일의 선택 표시를 복원합니다.
+- 마지막 창을 닫은 뒤 문서를 저장할 때의 탭 복원과 대화 기록 저장 실패 시 종료 취소 처리를 개선했습니다.
+
+English
+
+- Single-click a file in the explorer to preview it in an italicized tab. Selecting another file reuses the preview tab in that pane. Double-click the file or tab title, or start editing, to keep it open.
+- Closing the last window keeps Drafter and ongoing agent responses running. Click Drafter in the Dock to return to your workspace. Press ⌘Q to quit.
+- The explorer fits more files on screen and restores the active file selection when you reopen a window.
+- Improved tab restoration after saving with no open windows and handling of canceled quits when chat history cannot be saved.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.22/Drafter-0.1.22.dmg" length="10728795" type="application/octet-stream" sparkle:edSignature="tGJafTlqvhmVzShpPCwPNmCtb1cVbDql3s5nY1IQCB1cz3sUWl2O46gMT4V7YWbaBwRCVQnSmmaaYWYiNd1ZCQ=="/>
+        </item>
+        <item>
             <title>0.1.21</title>
             <pubDate>Thu, 24 Dec 2026 12:01:03 GMT</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.21</link>
