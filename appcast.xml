@@ -3,6 +3,29 @@
     <channel>
         <title>Drafter</title>
         <item>
+            <title>0.1.21</title>
+            <pubDate>Thu, 24 Dec 2026 12:01:03 GMT</pubDate>
+            <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.21</link>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Drafter 0.1.21
+
+한국어
+
+- 문서에 입력할 때 탐색기, 탭, 에이전트 대화의 불필요한 화면 갱신을 줄였습니다. 긴 대화를 열어 둔 상태에서도 더 부드럽게 작성할 수 있습니다.
+- Markdown 편집 시 서식이 바뀐 문단을 중심으로 화면을 갱신합니다.
+- 자기소개서 답변을 작성하는 동안 글자 수와 분량 판정이 이전 값에 머무는 문제를 수정했습니다. 채팅에 문항을 첨부할 때도 최신 답변을 사용합니다.
+
+English
+
+- Typing triggers fewer updates to the file explorer, tabs, and agent panel, especially with long conversations open.
+- Markdown editing now reapplies formatting to affected paragraphs when possible.
+- Fixed stale character counts and length checks while editing cover letters. Attaching a question to chat now uses the latest answer.
+]]></description>
+            <enclosure url="https://github.com/HOYUN-Y/drafter-releases/releases/download/v0.1.21/Drafter-0.1.21.dmg" length="10686742" type="application/octet-stream" sparkle:edSignature="w1A67+MYdHS4LK0ap52tpIvUP38Qna4m8vyNPBlKAso9y2CSN2LR/yPOKaOpicflR6+eW1dWuhuLWINPCLnMBw=="/>
+        </item>
+        <item>
             <title>0.1.20</title>
             <pubDate>Sun, 20 Dec 2026 13:17:26 GMT</pubDate>
             <link>https://github.com/HOYUN-Y/drafter-releases/releases/tag/v0.1.20</link>
